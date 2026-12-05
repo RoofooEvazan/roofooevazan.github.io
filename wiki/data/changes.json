@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-05T14:23:28.122Z",
+  "added": [],
+  "updated": [
+   {
+    "title": "All Necromancer Skills",
+    "edited": "2023-09-09T17:11:05Z",
+    "summary": "transclusion & links"
+   },
+   {
+    "title": "All Skills",
+    "edited": "2026-06-20T22:47:43Z",
+    "summary": "Link to Merc skills"
+   },
+   {
+    "title": "All Sorceress Skills",
+    "edited": "2023-09-09T17:11:45Z",
+    "summary": "transclusion & links"
+   },
+   {
+    "title": "Curses",
+    "edited": "2026-12-05T02:26:33Z",
+    "summary": "Note about synergies and curse mastery not effecting proc curses"
+   },
+   {
+    "title": "Lightning Spells",
+    "edited": "2026-12-05T02:28:59Z",
+    "summary": "/* Static Field */"
+   }
+  ],
+  "removed": []
+ },
+ {
   "date": "2026-11-29T14:23:31.467Z",
   "added": [],
   "updated": [

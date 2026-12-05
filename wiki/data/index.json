@@ -429,9 +429,9 @@
    "title": "All Necromancer Skills",
    "display": "All Necromancer Skills",
    "rev": 17346,
-   "touched": "2026-11-03T10:11:52Z",
+   "touched": "2026-12-05T02:26:33Z",
    "edited": "2023-09-09T17:11:05Z",
-   "len": 298836,
+   "len": 299098,
    "intro": "This page lists all Necromancer skills & stats. Also see: Necromancer Build Guides, Class Attributes, All Skills Attributes Attribute Level 1 /Level /Point Strength 15 Dexterity 25 • Attack Rating 80 +5 • Defense 6 +0.25"
   },
   {
@@ -469,9 +469,9 @@
    "title": "All Skills",
    "display": "All Skills",
    "rev": 23804,
-   "touched": "2026-11-28T15:39:08Z",
+   "touched": "2026-12-05T02:29:00Z",
    "edited": "2026-06-20T22:47:43Z",
-   "len": 1891886,
+   "len": 1892183,
    "intro": "Below is a compilation of all skills. Note that mercenaries may use different versions of the skills listed here. Also see: Skill Overview, Mercenary Skills Other skill compilation lists: All Amazon Skills All Assassin S"
   },
   {
@@ -479,9 +479,9 @@
    "title": "All Sorceress Skills",
    "display": "All Sorceress Skills",
    "rev": 17348,
-   "touched": "2026-10-28T03:16:56Z",
+   "touched": "2026-12-05T02:29:00Z",
    "edited": "2023-09-09T17:11:45Z",
-   "len": 259069,
+   "len": 259104,
    "intro": "This page lists all Sorceress skills & stats. Also see: Sorceress Build Guides, Class Attributes, All Skills Attributes Attribute Level 1 /Level /Point Strength 10 Dexterity 25 • Attack Rating 75 +5 • Defense 6 +0.25 Vit"
   },
   {
@@ -838,10 +838,10 @@
    "id": 82,
    "title": "Curses",
    "display": "Curses",
-   "rev": 24825,
-   "touched": "2026-11-03T10:11:51Z",
-   "edited": "2026-11-03T10:11:51Z",
-   "len": 95447,
+   "rev": 24934,
+   "touched": "2026-12-05T02:26:33Z",
+   "edited": "2026-12-05T02:26:33Z",
+   "len": 95709,
    "intro": "This page lists Necromancer skills from the Curses skill tree. Other Necromancer skills: Summoning Spells, Poison and Bone Spells, All Necromancer Skills Expand/Collapse All"
   },
   {
@@ -1398,10 +1398,10 @@
    "id": 106,
    "title": "Lightning Spells",
    "display": "Lightning Spells",
-   "rev": 24530,
-   "touched": "2026-10-23T22:00:27Z",
-   "edited": "2026-10-23T22:00:27Z",
-   "len": 70204,
+   "rev": 24935,
+   "touched": "2026-12-05T02:28:59Z",
+   "edited": "2026-12-05T02:28:59Z",
+   "len": 70239,
    "intro": "This page lists Sorceress skills from the Lightning Spells skill tree. Other Sorceress skills: Cold Spells, Fire Spells, All Sorceress Skills Expand/Collapse All"
   },
   {
@@ -10146,5 +10146,5 @@
    "iso": "2020-11-06"
   }
  ],
- "v": "c52190c177"
+ "v": "a03d4214c0"
 }
