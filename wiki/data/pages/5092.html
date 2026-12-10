@@ -171,6 +171,25 @@
 <li>If you receive the same error with a fresh character then your shared stash contains incompatible items and will not be able to use any non-Ladder characters.
 <ol><li>You will need to <b><a rel="nofollow" class="external text" href="https://discord.com/channels/701658302085595158/802993961827696640">#create-ticket</a></b> on Discord and request that your shared stash be deleted.  You will lose all items in your shared stash.</li>
 <li>After your stash has been cleared, you can try each character again.  If you still receive the error then an affected item is on that character either worn, in inventory or stash and will have to be deleted.</li></ol></li></ol>
+<div class="mw-heading mw-heading2"><h2 id="Linux_/_“Wrong_game_version”_after_a_Proton_update"><span id="Linux_.2F_.E2.80.9CWrong_game_version.E2.80.9D_after_a_Proton_update"></span>Linux / “Wrong game version” after a Proton update</h2></div>
+<figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/wiki/File:Wrong-game-version-error.png" class="mw-file-description"><img alt="Error message shown after Proton update." src="//static.wikitide.net/projectdiablo2wiki/thumb/a/ac/Wrong-game-version-error.png/250px-Wrong-game-version-error.png" decoding="async" loading="lazy" width="250" height="60" class="mw-file-element" srcset="//static.wikitide.net/projectdiablo2wiki/thumb/a/ac/Wrong-game-version-error.png/500px-Wrong-game-version-error.png 2x" /></a><figcaption>Error message shown after Proton update.</figcaption></figure>
+<p>PD2 displays: <b>“Wrong game version. Update the game with the launcher”</b>. In the affected setup, this appears related to the runner overriding PD2’s bundled ddraw.dll. An anti-cheat/version-integrity interaction is <b>suspected, not confirmed</b>; the message itself does not identify anti-cheat.
+</p><p>Two GE-Proton changes matter:
+</p>
+<ul><li><b>11-14 — November 23, 2026</b>: D7VK became <b>enabled by default (opt-out)</b>. The off-switch changed from <code>PROTON_USE_D7VK=0</code> to <code>PROTON_NO_D7VK=1</code>.</li>
+<li><b>11-17 — December 6, 2026: Forced DLL precedence</b> via KnownDLLs makes D7VK load even when a game ships its own <code>ddraw.dll</code>.</li></ul>
+<p>A runner update can arrive without a Lutris/Heroic application update.
+</p><p><b>Disable D7VK for PD2 only:</b>
+</p>
+<ul><li><b>GE-Proton 11-14+</b>: <code>PROTON_NO_D7VK=1</code>.</li>
+<li><b>Earlier GE with opt-in D7VK, through 11-13</b>: <code>PROTON_USE_D7VK=0</code>. Builds without D7VK need no toggle.</li>
+<li><b>Proton-CachyOS / DW-Proton</b>: <code>PROTON_D7VK_DDRAW=0</code>.</li>
+<li><b>Proton-Anime</b>: <code>PROTON_USE_D7VK=0</code> (verified with Anime 11-7).</li></ul>
+<p><b>Fallback</b>: <code>PROTON_USE_WINED3D=1</code> also disables D7VK in current GE and CachyOS. It changes other Direct3D rendering too, so prefer the dedicated switch. This is <b>not universal</b> across forks; plain Wine does not inherently recognize <code>PROTON_*</code>.
+</p><p><b>Lutris</b>: Stop PD2 and its launcher → right-click PD2 → <b>Configure → System options → Environment variables</b> → add a row → variable under <b>Key</b>, value under <b>Value → Save</b>.
+</p><p><b>Heroic</b>: Stop PD2 and its launcher → PD2’s game page → <b>Settings → Advanced → Environment Variables</b> → variable under <b>Name</b>, value under <b>Value</b> → green <b>+</b> to save.
+</p><p>For newer GE: key/name PROTON_NO_D7VK, value <code>1</code>. No <code>=</code>, quotes or <code>%command%</code> in the separate fields. Relaunch afterward. Keep PD2’s DLLs and existing overrides intact.
+</p>
 <div class="mw-heading mw-heading1"><h1 id="Performance_&amp;_graphical_issues"><span id="Performance_.26_graphical_issues"></span>Performance &amp; graphical issues</h1></div>
 <div class="mw-heading mw-heading2"><h2 id="Choppy_FPS_while_playing_online_or_offline_with_DDraw_graphics">Choppy FPS while playing online or offline with DDraw graphics</h2></div>
 <ol><li>Reboot</li>

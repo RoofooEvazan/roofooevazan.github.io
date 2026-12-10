@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-10T14:23:29.471Z",
+  "added": [],
+  "updated": [
+   {
+    "title": "All Paladin Skills",
+    "edited": "2023-09-09T17:11:27Z",
+    "summary": "transclusion & links"
+   },
+   {
+    "title": "All Skills",
+    "edited": "2026-06-20T22:47:43Z",
+    "summary": "Link to Merc skills"
+   },
+   {
+    "title": "All Topics",
+    "edited": "2023-09-09T16:57:53Z",
+    "summary": "added topics"
+   },
+   {
+    "title": "Combat Skills (Paladin)",
+    "edited": "2026-12-10T02:34:55Z",
+    "summary": "/* Joust */"
+   },
+   {
+    "title": "Support FAQ",
+    "edited": "2026-12-10T04:47:55Z",
+    "summary": "/* Linux / “Wrong game version” after a Proton update */"
+   }
+  ],
+  "removed": []
+ },
+ {
   "date": "2026-12-05T14:23:28.122Z",
   "added": [],
   "updated": [

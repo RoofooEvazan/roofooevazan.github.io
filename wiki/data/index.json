@@ -439,9 +439,9 @@
    "title": "All Paladin Skills",
    "display": "All Paladin Skills",
    "rev": 17347,
-   "touched": "2026-11-01T01:08:41Z",
+   "touched": "2026-12-10T02:34:56Z",
    "edited": "2023-09-09T17:11:27Z",
-   "len": 269220,
+   "len": 269413,
    "intro": "This page lists all Paladin skills & stats. Also see: Paladin Build Guides, Class Attributes, All Skills Attributes Attribute Level 1 /Level /Point Strength 25 Dexterity 20 • Attack Rating 85 +5 • Defense 5 +0.25 Vitalit"
   },
   {
@@ -469,9 +469,9 @@
    "title": "All Skills",
    "display": "All Skills",
    "rev": 23804,
-   "touched": "2026-12-05T02:29:00Z",
+   "touched": "2026-12-10T02:34:56Z",
    "edited": "2026-06-20T22:47:43Z",
-   "len": 1892183,
+   "len": 1892376,
    "intro": "Below is a compilation of all skills. Note that mercenaries may use different versions of the skills listed here. Also see: Skill Overview, Mercenary Skills Other skill compilation lists: All Amazon Skills All Assassin S"
   },
   {
@@ -489,9 +489,9 @@
    "title": "All Topics",
    "display": "All Topics",
    "rev": 17342,
-   "touched": "2026-11-28T20:02:21Z",
+   "touched": "2026-12-10T04:47:55Z",
    "edited": "2023-09-09T16:57:53Z",
-   "len": 1815348,
+   "len": 1818263,
    "intro": "Below is a compilation of all topics other than individual skills and items: Expand/Collapse All General Changes"
   },
   {
@@ -778,10 +778,10 @@
    "id": 101,
    "title": "Combat Skills (Paladin)",
    "display": "Combat Skills (Paladin)",
-   "rev": 24755,
-   "touched": "2026-11-01T01:08:41Z",
-   "edited": "2026-11-01T01:08:41Z",
-   "len": 112401,
+   "rev": 24938,
+   "touched": "2026-12-10T02:34:55Z",
+   "edited": "2026-12-10T02:34:55Z",
+   "len": 112594,
    "intro": "This page lists Paladin skills from the Combat Skills skill tree. Other Paladin skills: Defensive Auras, Offensive Auras, All Paladin Skills Expand/Collapse All"
   },
   {
@@ -1959,7 +1959,7 @@
    "title": "RWShields",
    "display": "RWShields",
    "rev": 24887,
-   "touched": "2026-11-13T05:33:50Z",
+   "touched": "2026-12-09T19:25:27Z",
    "edited": "2026-11-13T05:33:50Z",
    "len": 17585,
    "intro": "This page lists all shield runewords. Other runewords: Quivers, Helms, Chests, Weapons, All Runewords"
@@ -2218,10 +2218,10 @@
    "id": 5092,
    "title": "Support FAQ",
    "display": "Support FAQ",
-   "rev": 23951,
-   "touched": "2026-10-16T18:25:03Z",
-   "edited": "2026-09-25T12:45:27Z",
-   "len": 77336,
+   "rev": 24942,
+   "touched": "2026-12-10T04:47:55Z",
+   "edited": "2026-12-10T04:47:55Z",
+   "len": 80251,
    "intro": "Game errors & crashes"
   },
   {
@@ -8088,6 +8088,7 @@
   "5092#Crash_due_to_sound_issues": "help#5092-Crash_due_to_sound_issues",
   "5092#CD-ROM_drive_error": "help#5092-CD-ROM_drive_error",
   "5092#Unable_to_enter_game,_generic_bad_file/inventory_data": "help#5092-Unable_to_enter_game,_generic_bad_file/inventory_data",
+  "5092#Linux_/_“Wrong_game_version”_after_a_Proton_update": "help#5092-Linux_/_“Wrong_game_version”_after_a_Proton_update",
   "5092#Performance_&_graphical_issues": "help?cat=Performance%20%26%20graphical%20issues",
   "5092#Choppy_FPS_while_playing_online_or_offline_with_DDraw_graphics": "help#5092-Choppy_FPS_while_playing_online_or_offline_with_DDraw_graphics",
   "5092#Strange_graphics_when_moving_with_Motion_Prediction_enabled": "help#5092-Strange_graphics_when_moving_with_Motion_Prediction_enabled",
@@ -10146,5 +10147,5 @@
    "iso": "2020-11-06"
   }
  ],
- "v": "a03d4214c0"
+ "v": "15954df2bc"
 }
